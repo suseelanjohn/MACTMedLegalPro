@@ -1,6 +1,7 @@
 pluginManagement {
     repositories {
         google()
+        maven("https://maven.google.com")
         mavenCentral()
         gradlePluginPortal()
     }
